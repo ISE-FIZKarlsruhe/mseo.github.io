@@ -3,7 +3,7 @@ base_prefixes:
 - periodictable
 - PERIODICTABLEALT
 changed: true
-date: 2025-07-01 16:19:33.963609
+date: 2026-12-08 03:07:48.967348
 metrics:
   'Axioms: Breakdown of axiom types':
     AnnotationAssertion: 2

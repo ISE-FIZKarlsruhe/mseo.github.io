@@ -3,7 +3,7 @@ base_prefixes:
 - wild
 - WILDALT
 changed: true
-date: 2025-07-01 16:19:51.387066
+date: 2026-12-08 03:08:07.084800
 metrics:
   'Axioms: Breakdown of axiom types':
     AnnotationAssertion: 2
